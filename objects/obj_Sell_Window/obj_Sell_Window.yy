@@ -27,7 +27,7 @@
   "physicsShapePoints":[],
   "physicsStartAwake":true,
   "properties":[
-    {"$GMObjectProperty":"v2","%Name":"belongs_to","filters":[],"listItems":[],"multiselect":false,"name":"belongs_to","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"obj_Generic_NPC","path":"objects/obj_Generic_NPC/obj_Generic_NPC.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"obj_Generic_NPC","varType":5,},
+    {"$GMObjectProperty":"v2","%Name":"npc_type","filters":[],"listItems":[],"multiselect":false,"name":"npc_type","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resource":{"name":"obj_Generic_NPC","path":"objects/obj_Generic_NPC/obj_Generic_NPC.yy",},"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"obj_Generic_NPC","varType":5,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
