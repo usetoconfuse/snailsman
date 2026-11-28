@@ -1,9 +1,7 @@
 {
   "FolderOrderSettings":[],
   "ResourceOrderSettings":[
-<<<<<<< HEAD
     {"name":"FontTimer","order":1,"path":"fonts/FontTimer/FontTimer.yy",},
-=======
     {"name":"obj_Crystal_Ball","order":11,"path":"objects/obj_Crystal_Ball/obj_Crystal_Ball.yy",},
     {"name":"obj_Generic_Grid_Cell","order":8,"path":"objects/obj_Generic_Grid_Cell/obj_Generic_Grid_Cell.yy",},
     {"name":"obj_Mushroom_2","order":3,"path":"objects/obj_Mushroom_2/obj_Mushroom_2.yy",},
@@ -29,6 +27,5 @@
     {"name":"sprTilemapBg","order":1,"path":"sprites/sprTilemapBg/sprTilemapBg.yy",},
     {"name":"sprTilemapWalls","order":11,"path":"sprites/sprTilemapWalls/sprTilemapWalls.yy",},
     {"name":"sprTimer","order":6,"path":"sprites/sprTimer/sprTimer.yy",},
->>>>>>> 7faaa705e1e6e072d4a6d2353a706cd04f20c0de
   ],
 }
