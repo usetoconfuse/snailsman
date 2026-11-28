@@ -13,6 +13,7 @@ for (var i = 0; i < ds_list_size(insts); i++)
 			{
 				this_cell = occupying;
 				show_debug_message("Attempted to move from " + string(this_cell.id) + " to " + string(other_cell.id));
+				show_debug_message("Occupying value: " + string(other_cell.occupied_by));
 				if (other_cell.occupied_by == -1) {
 					show_debug_message("Other cell empty");
 					this_cell.occupied_by = -1;
