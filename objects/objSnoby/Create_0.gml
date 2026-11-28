@@ -1,0 +1,1 @@
+snobySpeed = 5;

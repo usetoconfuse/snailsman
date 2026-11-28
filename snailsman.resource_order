@@ -7,7 +7,11 @@
   "ResourceOrderSettings":[
     {"name":"obj_Shop_Grid_Cell","order":2,"path":"objects/obj_Shop_Grid_Cell/obj_Shop_Grid_Cell.yy",},
     {"name":"obj_Shop_Grid","order":1,"path":"objects/obj_Shop_Grid/obj_Shop_Grid.yy",},
+    {"name":"objSnoby","order":11,"path":"objects/objSnoby/objSnoby.yy",},
     {"name":"spr_Shop_Grid_Cell","order":2,"path":"sprites/spr_Shop_Grid_Cell/spr_Shop_Grid_Cell.yy",},
     {"name":"spr_Shop_Grid","order":1,"path":"sprites/spr_Shop_Grid/spr_Shop_Grid.yy",},
+    {"name":"sprSnoby","order":10,"path":"sprites/sprSnoby/sprSnoby.yy",},
+    {"name":"sprTilemapBg","order":12,"path":"sprites/sprTilemapBg/sprTilemapBg.yy",},
+    {"name":"sprTilemapWalls","order":13,"path":"sprites/sprTilemapWalls/sprTilemapWalls.yy",},
   ],
 }
