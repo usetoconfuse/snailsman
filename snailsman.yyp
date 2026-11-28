@@ -32,6 +32,7 @@
   },
   "name":"snailsman",
   "resources":[
+    {"id":{"name":"FontMoney","path":"fonts/FontMoney/FontMoney.yy",},},
     {"id":{"name":"FontTimer","path":"fonts/FontTimer/FontTimer.yy",},},
     {"id":{"name":"FontTimerQTE","path":"fonts/FontTimerQTE/FontTimerQTE.yy",},},
     {"id":{"name":"mgScavengingQTE","path":"objects/mgScavengingQTE/mgScavengingQTE.yy",},},
