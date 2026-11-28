@@ -1,7 +1,7 @@
 {
   "FolderOrderSettings":[
-    {"name":"button sprites","order":6,"path":"folders/mg buttons/button sprites.yy",},
     {"name":"mg buttons","order":4,"path":"folders/mg buttons.yy",},
+    {"name":"button sprites","order":6,"path":"folders/mg buttons/button sprites.yy",},
     {"name":"mg scavenging qte","order":1,"path":"folders/mg scavenging qte.yy",},
   ],
   "ResourceOrderSettings":[
