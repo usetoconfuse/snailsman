@@ -1,5 +1,20 @@
 {
   "FolderOrderSettings":[
+<<<<<<< HEAD
+    {"name":"mg speedy snail","order":4,"path":"folders/mg speedy snail.yy",},
+    {"name":"objects","order":1,"path":"folders/objects.yy",},
+    {"name":"rooms","order":2,"path":"folders/rooms.yy",},
+    {"name":"tilesets","order":3,"path":"folders/tilesets.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"mgSpeedySnail","order":2,"path":"objects/mgSpeedySnail/mgSpeedySnail.yy",},
+    {"name":"obj_Shop_Grid_Cell","order":2,"path":"objects/obj_Shop_Grid_Cell/obj_Shop_Grid_Cell.yy",},
+    {"name":"obj_Shop_Grid","order":1,"path":"objects/obj_Shop_Grid/obj_Shop_Grid.yy",},
+    {"name":"objButtonD","order":1,"path":"objects/objButtonD/objButtonD.yy",},
+    {"name":"objMOVEROOM","order":5,"path":"objects/objMOVEROOM/objMOVEROOM.yy",},
+    {"name":"objSnoby","order":3,"path":"objects/objSnoby/objSnoby.yy",},
+    {"name":"roomMgTravel","order":1,"path":"rooms/roomMgTravel/roomMgTravel.yy",},
+=======
     {"name":"objects","order":8,"path":"folders/objects.yy",},
     {"name":"rooms","order":9,"path":"folders/rooms.yy",},
     {"name":"sprites","order":7,"path":"folders/sprites.yy",},
@@ -11,10 +26,18 @@
     {"name":"obj_Shop_Grid","order":1,"path":"objects/obj_Shop_Grid/obj_Shop_Grid.yy",},
     {"name":"objSnoby","order":11,"path":"objects/objSnoby/objSnoby.yy",},
     {"name":"spr_Mushroom_2","order":3,"path":"sprites/spr_Mushroom_2/spr_Mushroom_2.yy",},
+>>>>>>> 7dcf1955afded4b34662a24ef7b778fba12929fc
     {"name":"spr_Shop_Grid_Cell","order":2,"path":"sprites/spr_Shop_Grid_Cell/spr_Shop_Grid_Cell.yy",},
     {"name":"spr_Shop_Grid","order":1,"path":"sprites/spr_Shop_Grid/spr_Shop_Grid.yy",},
-    {"name":"sprSnoby","order":10,"path":"sprites/sprSnoby/sprSnoby.yy",},
-    {"name":"sprTilemapBg","order":12,"path":"sprites/sprTilemapBg/sprTilemapBg.yy",},
-    {"name":"sprTilemapWalls","order":13,"path":"sprites/sprTilemapWalls/sprTilemapWalls.yy",},
+    {"name":"sprButtonA","order":6,"path":"sprites/sprButtonA/sprButtonA.yy",},
+    {"name":"sprButtonAPressed","order":7,"path":"sprites/sprButtonAPressed/sprButtonAPressed.yy",},
+    {"name":"sprButtonD","order":8,"path":"sprites/sprButtonD/sprButtonD.yy",},
+    {"name":"sprButtonDPressed","order":9,"path":"sprites/sprButtonDPressed/sprButtonDPressed.yy",},
+    {"name":"sprMgEnd","order":5,"path":"sprites/sprMgEnd/sprMgEnd.yy",},
+    {"name":"sprSnoby","order":5,"path":"sprites/sprSnoby/sprSnoby.yy",},
+    {"name":"sprTilemapBg","order":3,"path":"sprites/sprTilemapBg/sprTilemapBg.yy",},
+    {"name":"sprTilemapWalls","order":4,"path":"sprites/sprTilemapWalls/sprTilemapWalls.yy",},
+    {"name":"tilesetInteraction","order":2,"path":"tilesets/tilesetInteraction/tilesetInteraction.yy",},
+    {"name":"tilesetWalls","order":1,"path":"tilesets/tilesetWalls/tilesetWalls.yy",},
   ],
 }
