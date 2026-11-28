@@ -1,3 +1,5 @@
+depth = -50;
+
 // Draw to the screen //
 draw_set_font(FontTimer);
 draw_text(x - 743, 42, "Time left of the day: ");
