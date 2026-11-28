@@ -4,12 +4,19 @@
   "eventList":[],
   "managed":true,
   "name":"obj_NPC_Wizard",
-  "overriddenProperties":[],
+  "overriddenProperties":[
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Generic_NPC","path":"objects/obj_Generic_NPC/obj_Generic_NPC.yy",},"propertyId":{"name":"favourite","path":"objects/obj_Generic_NPC/obj_Generic_NPC.yy",},"resource":{"name":"obj_Crystal_Ball","path":"objects/obj_Crystal_Ball/obj_Crystal_Ball.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"obj_Crystal_Ball",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Generic_NPC","path":"objects/obj_Generic_NPC/obj_Generic_NPC.yy",},"propertyId":{"name":"portrait","path":"objects/obj_Generic_NPC/obj_Generic_NPC.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"spr_Portrait_Wizard",},
+    {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Generic_NPC","path":"objects/obj_Generic_NPC/obj_Generic_NPC.yy",},"propertyId":{"name":"sprite","path":"objects/obj_Generic_NPC/obj_Generic_NPC.yy",},"resource":{"name":"spr_NPC_Wizard","path":"sprites/spr_NPC_Wizard/spr_NPC_Wizard.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"spr_NPC_Wizard",},
+  ],
   "parent":{
     "name":"objects",
     "path":"folders/objects.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_Generic_NPC",
+    "path":"objects/obj_Generic_NPC/obj_Generic_NPC.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
