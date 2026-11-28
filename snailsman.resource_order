@@ -1,7 +1,7 @@
 {
   "FolderOrderSettings":[
-    {"name":"rooms","order":9,"path":"folders/rooms.yy",},
     {"name":"objects","order":8,"path":"folders/objects.yy",},
+    {"name":"rooms","order":9,"path":"folders/rooms.yy",},
     {"name":"sprites","order":7,"path":"folders/sprites.yy",},
   ],
   "ResourceOrderSettings":[
