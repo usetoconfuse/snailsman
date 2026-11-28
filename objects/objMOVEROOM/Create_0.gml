@@ -1,1 +1,1 @@
-room_goto(roomMgTravel);
+room_goto(roomMgScavenge);

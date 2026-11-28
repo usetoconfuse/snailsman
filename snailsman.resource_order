@@ -1,6 +1,7 @@
 {
   "FolderOrderSettings":[],
   "ResourceOrderSettings":[
+    {"name":"FontTimer","order":1,"path":"fonts/FontTimer/FontTimer.yy",},
     {"name":"obj_Crystal_Ball","order":11,"path":"objects/obj_Crystal_Ball/obj_Crystal_Ball.yy",},
     {"name":"obj_Generic_Grid_Cell","order":8,"path":"objects/obj_Generic_Grid_Cell/obj_Generic_Grid_Cell.yy",},
     {"name":"obj_Generic_NPC","order":14,"path":"objects/obj_Generic_NPC/obj_Generic_NPC.yy",},
@@ -25,6 +26,7 @@
     {"name":"spr_Shop_Grid_Cell","order":10,"path":"sprites/spr_Shop_Grid_Cell/spr_Shop_Grid_Cell.yy",},
     {"name":"spr_Shop_Grid","order":3,"path":"sprites/spr_Shop_Grid/spr_Shop_Grid.yy",},
     {"name":"spr_Snail","order":4,"path":"sprites/spr_Snail/spr_Snail.yy",},
+    {"name":"sprBarTemp","order":15,"path":"sprites/sprBarTemp/sprBarTemp.yy",},
     {"name":"sprGameOverTemp","order":5,"path":"sprites/sprGameOverTemp/sprGameOverTemp.yy",},
     {"name":"sprSnoby","order":9,"path":"sprites/sprSnoby/sprSnoby.yy",},
     {"name":"sprSnobyOldVers","order":2,"path":"sprites/sprSnobyOldVers/sprSnobyOldVers.yy",},
