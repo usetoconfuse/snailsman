@@ -24,10 +24,11 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.1.34",
+    "IDEVersion":"2024.14.4.222",
   },
   "name":"snailsman",
   "resources":[
+    {"id":{"name":"FontTimer","path":"fonts/FontTimer/FontTimer.yy",},},
     {"id":{"name":"mgScavengingQTE","path":"objects/mgScavengingQTE/mgScavengingQTE.yy",},},
     {"id":{"name":"mgSpeedySnail","path":"objects/mgSpeedySnail/mgSpeedySnail.yy",},},
     {"id":{"name":"obj_Crystal_Ball","path":"objects/obj_Crystal_Ball/obj_Crystal_Ball.yy",},},
@@ -78,7 +79,6 @@
     {"id":{"name":"sprSnobyOldVers","path":"sprites/sprSnobyOldVers/sprSnobyOldVers.yy",},},
     {"id":{"name":"sprTilemapBg","path":"sprites/sprTilemapBg/sprTilemapBg.yy",},},
     {"id":{"name":"sprTilemapWalls","path":"sprites/sprTilemapWalls/sprTilemapWalls.yy",},},
-    {"id":{"name":"sprTimer","path":"sprites/sprTimer/sprTimer.yy",},},
     {"id":{"name":"tilesetBg","path":"tilesets/tilesetBg/tilesetBg.yy",},},
     {"id":{"name":"tilesetInteraction","path":"tilesets/tilesetInteraction/tilesetInteraction.yy",},},
     {"id":{"name":"tilesetWalls","path":"tilesets/tilesetWalls/tilesetWalls.yy",},},
