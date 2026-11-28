@@ -32,6 +32,5 @@
     {"name":"sprSnobyOldVers","order":2,"path":"sprites/sprSnobyOldVers/sprSnobyOldVers.yy",},
     {"name":"sprTilemapBg","order":1,"path":"sprites/sprTilemapBg/sprTilemapBg.yy",},
     {"name":"sprTilemapWalls","order":11,"path":"sprites/sprTilemapWalls/sprTilemapWalls.yy",},
-    {"name":"sprTimer","order":6,"path":"sprites/sprTimer/sprTimer.yy",},
   ],
 }
