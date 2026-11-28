@@ -119,8 +119,8 @@
   "maintainGms1Font":false,
   "name":"FontTimer",
   "parent":{
-    "name":"snailsman",
-    "path":"snailsman.yyp",
+    "name":"Fonts",
+    "path":"folders/Fonts.yy",
   },
   "pointRounding":0,
   "ranges":[
