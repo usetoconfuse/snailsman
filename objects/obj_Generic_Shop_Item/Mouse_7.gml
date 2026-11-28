@@ -5,6 +5,6 @@ if (inst != noone)
 {
 	with (inst)
 	{
-		draggable = false; // If above conditions are met, bring the object to the cursor
+		draggable = false;
 	}
 }
