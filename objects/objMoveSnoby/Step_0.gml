@@ -4,8 +4,15 @@ if instance_exists(mgSpeedySnail) {
 	if mgSpeedySnail.active == true {
 		if (keyA != 0) and (keyD != 0){
 			move_and_collide(snobySpeed+50, 0 , tilemap)
-			
-			
+		}
+	
+		tilemapEnd = layer_tilemap_get_id("TilesInteract");
+		if place_meeting(x, y, tilemapEnd) {
+		room_goto(rm_Shop);	
+		}
+	}
+}
+
 			// new stuff 
 			/*
 			move_and_collide(snobySpeed+50, 0 , tilemap)
@@ -17,13 +24,3 @@ if instance_exists(mgSpeedySnail) {
 			*/
 			// new stuff
 			
-		}
-	
-		tilemapEnd = layer_tilemap_get_id("TilesInteract");
-		if place_meeting(x, y, tilemapEnd) {
-		room_goto(rm_Shop);	
-		}
-	}
-}
-
-
