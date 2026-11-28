@@ -1,10 +1,35 @@
-var inst;
-
-inst = instance_position(mouse_x, mouse_y, obj_Generic_Shop_Item);
-if (inst != noone)
+insts = ds_list_create();
+instance_position_list(mouse_x, mouse_y, obj_Generic_Shop_Item, insts, true);
+for (var i = 0; i < ds_list_size(insts); i++)
 {
+	inst = ds_list_find_value(insts, i);
 	with (inst)
 	{
+		// Update occupying cell if we are moused over one
+		if (draggable = true)
+		{
+			other_cell = instance_position(mouse_x, mouse_y, obj_Shop_Grid_Cell);
+			if (other_cell != noone && other_cell != occupying)
+			{
+				this_cell = occupying;
+				show_debug_message("Attempted to move from " + string(this_cell.id) + " to " + string(other_cell.id));
+				if (other_cell.occupied_by == -1) {
+					show_debug_message("Other cell empty");
+					this_cell.occupied_by = -1;
+					occupying = other_cell;
+					other_cell.occupied_by = inst;
+				}
+				else { // Swap items
+					show_debug_message("Other cell occupied");
+					other_item = other_cell.occupied_by;
+					other_cell.occupied_by = inst;
+					occupying = other_cell;
+					other_item.occupying = this_cell;
+					this_cell.occupied_by = other_item;
+				}
+			}
+		}
 		draggable = false;
+		depth = -1;
 	}
 }

@@ -1,4 +1,4 @@
-grid = ds_grid_create(grid_length_x, grid_length_y);
+var grid = ds_grid_create(grid_length_x, grid_length_y);
 
 // Add each shop grid cell to the above 2d array
 for (var i = 0; i < instance_number(obj_Shop_Grid_Cell); ++i)
