@@ -1,3 +1,5 @@
+event_inherited();
+
 // Highlight grid cell if we are dragging an object over it
 if (position_meeting(mouse_x, mouse_y, self))
 {
