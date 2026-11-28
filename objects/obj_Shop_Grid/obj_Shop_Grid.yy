@@ -26,8 +26,8 @@
   "properties":[
     {"$GMObjectProperty":"v2","%Name":"selected_cell_x","filters":[],"listItems":[],"multiselect":false,"name":"selected_cell_x","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":1,},
     {"$GMObjectProperty":"v2","%Name":"selected_cell_y","filters":[],"listItems":[],"multiselect":false,"name":"selected_cell_y","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"0","varType":1,},
-    {"$GMObjectProperty":"v2","%Name":"grid_length_x","filters":[],"listItems":[],"multiselect":false,"name":"grid_length_x","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"2","varType":1,},
-    {"$GMObjectProperty":"v2","%Name":"grid_length_y","filters":[],"listItems":[],"multiselect":false,"name":"grid_length_y","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"2","varType":1,},
+    {"$GMObjectProperty":"v2","%Name":"grid_length_x","filters":[],"listItems":[],"multiselect":false,"name":"grid_length_x","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"4","varType":1,},
+    {"$GMObjectProperty":"v2","%Name":"grid_length_y","filters":[],"listItems":[],"multiselect":false,"name":"grid_length_y","rangeEnabled":false,"rangeMax":10.0,"rangeMin":0.0,"resourceType":"GMObjectProperty","resourceVersion":"2.0","value":"1","varType":1,},
   ],
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
