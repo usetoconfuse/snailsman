@@ -13,5 +13,5 @@ else if (occupying != -1) {
 }
 else {
 	occupying = instance_nearest(x, y, obj_Generic_Grid_Cell);
-	occupying.occupied_by = id;
+	occupying.occupied_by = self;
 }
