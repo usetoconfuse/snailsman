@@ -33,3 +33,6 @@ for (var i = 0; i < ds_list_size(insts); i++)
 		depth = -1;
 	}
 }
+
+ds_list_destroy(insts);
+insts = -1; // Destroy to prevent memory leaks
