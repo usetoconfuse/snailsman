@@ -36,8 +36,8 @@
   ],
   "name":"rm_Shop",
   "parent":{
-    "name":"snailsman",
-    "path":"snailsman.yyp",
+    "name":"rooms",
+    "path":"folders/rooms.yy",
   },
   "parentRoom":null,
   "physicsSettings":{

@@ -9,8 +9,8 @@
   "name":"obj_Shop_Grid_Cell",
   "overriddenProperties":[],
   "parent":{
-    "name":"snailsman",
-    "path":"snailsman.yyp",
+    "name":"objects",
+    "path":"folders/objects.yy",
   },
   "parentObjectId":{
     "name":"obj_Shop_Grid",
