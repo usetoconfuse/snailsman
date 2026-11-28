@@ -45,6 +45,7 @@
     {"id":{"name":"obj_Sell_Grid_Cell","path":"objects/obj_Sell_Grid_Cell/obj_Sell_Grid_Cell.yy",},},
     {"id":{"name":"obj_Sell_Item_Indicator","path":"objects/obj_Sell_Item_Indicator/obj_Sell_Item_Indicator.yy",},},
     {"id":{"name":"obj_Sell_Window","path":"objects/obj_Sell_Window/obj_Sell_Window.yy",},},
+    {"id":{"name":"obj_Shop_Grid_Cell","path":"objects/obj_Shop_Grid_Cell/obj_Shop_Grid_Cell.yy",},},
     {"id":{"name":"obj_Shop_Grid","path":"objects/obj_Shop_Grid/obj_Shop_Grid.yy",},},
     {"id":{"name":"obj_Snail","path":"objects/obj_Snail/obj_Snail.yy",},},
     {"id":{"name":"objButtonA","path":"objects/objButtonA/objButtonA.yy",},},
