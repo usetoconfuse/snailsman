@@ -11,3 +11,7 @@ if mgSpeedySnail.active == true {
 	room_goto(rm_Shop);	
 	}
 }
+
+if mgScavengingQTE.active == true {
+	;
+}
