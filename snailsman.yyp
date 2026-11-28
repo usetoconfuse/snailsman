@@ -28,6 +28,7 @@
   },
   "name":"snailsman",
   "resources":[
+    {"id":{"name":"FontTimer","path":"fonts/FontTimer/FontTimer.yy",},},
     {"id":{"name":"mgScavengingQTE","path":"objects/mgScavengingQTE/mgScavengingQTE.yy",},},
     {"id":{"name":"mgSpeedySnail","path":"objects/mgSpeedySnail/mgSpeedySnail.yy",},},
     {"id":{"name":"obj_Crystal_Ball","path":"objects/obj_Crystal_Ball/obj_Crystal_Ball.yy",},},
@@ -64,6 +65,7 @@
     {"id":{"name":"spr_Shop_Grid_Cell","path":"sprites/spr_Shop_Grid_Cell/spr_Shop_Grid_Cell.yy",},},
     {"id":{"name":"spr_Shop_Grid","path":"sprites/spr_Shop_Grid/spr_Shop_Grid.yy",},},
     {"id":{"name":"spr_Snail","path":"sprites/spr_Snail/spr_Snail.yy",},},
+    {"id":{"name":"sprBarTemp","path":"sprites/sprBarTemp/sprBarTemp.yy",},},
     {"id":{"name":"sprButtonA","path":"sprites/sprButtonA/sprButtonA.yy",},},
     {"id":{"name":"sprButtonAPressed","path":"sprites/sprButtonAPressed/sprButtonAPressed.yy",},},
     {"id":{"name":"sprButtonD","path":"sprites/sprButtonD/sprButtonD.yy",},},
@@ -78,7 +80,6 @@
     {"id":{"name":"sprSnobyOldVers","path":"sprites/sprSnobyOldVers/sprSnobyOldVers.yy",},},
     {"id":{"name":"sprTilemapBg","path":"sprites/sprTilemapBg/sprTilemapBg.yy",},},
     {"id":{"name":"sprTilemapWalls","path":"sprites/sprTilemapWalls/sprTilemapWalls.yy",},},
-    {"id":{"name":"sprTimer","path":"sprites/sprTimer/sprTimer.yy",},},
     {"id":{"name":"tilesetBg","path":"tilesets/tilesetBg/tilesetBg.yy",},},
     {"id":{"name":"tilesetInteraction","path":"tilesets/tilesetInteraction/tilesetInteraction.yy",},},
     {"id":{"name":"tilesetWalls","path":"tilesets/tilesetWalls/tilesetWalls.yy",},},
