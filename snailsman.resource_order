@@ -1,8 +1,12 @@
 {
-  "FolderOrderSettings":[],
+  "FolderOrderSettings":[
+    {"name":"Fonts","order":3,"path":"folders/Fonts.yy",},
+    {"name":"mg button pressed","order":8,"path":"folders/mg buttons/button sprites/mg button pressed.yy",},
+  ],
   "ResourceOrderSettings":[
     {"name":"FontMoney","order":2,"path":"fonts/FontMoney/FontMoney.yy",},
     {"name":"FontTimer","order":1,"path":"fonts/FontTimer/FontTimer.yy",},
+    {"name":"FontTimerQTE","order":1,"path":"fonts/FontTimerQTE/FontTimerQTE.yy",},
     {"name":"obj_Crystal_Ball","order":11,"path":"objects/obj_Crystal_Ball/obj_Crystal_Ball.yy",},
     {"name":"obj_Generic_Grid_Cell","order":8,"path":"objects/obj_Generic_Grid_Cell/obj_Generic_Grid_Cell.yy",},
     {"name":"obj_Generic_NPC","order":14,"path":"objects/obj_Generic_NPC/obj_Generic_NPC.yy",},
@@ -35,6 +39,12 @@
     {"name":"spr_Snail","order":4,"path":"sprites/spr_Snail/spr_Snail.yy",},
     {"name":"sprBarTemp","order":14,"path":"sprites/sprBarTemp/sprBarTemp.yy",},
     {"name":"sprBg","order":16,"path":"sprites/sprBg/sprBg.yy",},
+    {"name":"sprButtonA","order":2,"path":"sprites/sprButtonA/sprButtonA.yy",},
+    {"name":"sprButtonD","order":5,"path":"sprites/sprButtonD/sprButtonD.yy",},
+    {"name":"sprButtonDPressed","order":1,"path":"sprites/sprButtonDPressed/sprButtonDPressed.yy",},
+    {"name":"sprButtonS","order":6,"path":"sprites/sprButtonS/sprButtonS.yy",},
+    {"name":"sprButtonSPressed","order":2,"path":"sprites/sprButtonSPressed/sprButtonSPressed.yy",},
+    {"name":"sprButtonWPressed","order":3,"path":"sprites/sprButtonWPressed/sprButtonWPressed.yy",},
     {"name":"sprGameOverTemp","order":5,"path":"sprites/sprGameOverTemp/sprGameOverTemp.yy",},
     {"name":"sprSnoby","order":8,"path":"sprites/sprSnoby/sprSnoby.yy",},
     {"name":"sprSnobyOldVers","order":2,"path":"sprites/sprSnobyOldVers/sprSnobyOldVers.yy",},

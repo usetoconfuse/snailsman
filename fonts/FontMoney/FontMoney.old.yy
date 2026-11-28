@@ -1,6 +1,6 @@
 {
   "$GMFont":"",
-  "%Name":"FontTimer_1",
+  "%Name":"FontMoney",
   "AntiAlias":1,
   "applyKerning":0,
   "ascender":37,
@@ -117,7 +117,7 @@
   "last":0,
   "lineHeight":47,
   "maintainGms1Font":false,
-  "name":"FontTimer_1",
+  "name":"FontMoney",
   "parent":{
     "name":"snailsman",
     "path":"snailsman.yyp",

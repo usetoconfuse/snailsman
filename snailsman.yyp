@@ -10,8 +10,10 @@
   },
   "defaultScriptType":1,
   "Folders":[
+    {"$GMFolder":"","%Name":"Fonts","folderPath":"folders/Fonts.yy","name":"Fonts","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"mg buttons","folderPath":"folders/mg buttons.yy","name":"mg buttons","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"button sprites","folderPath":"folders/mg buttons/button sprites.yy","name":"button sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"mg button pressed","folderPath":"folders/mg buttons/button sprites/mg button pressed.yy","name":"mg button pressed","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"mg scavenging qte","folderPath":"folders/mg scavenging qte.yy","name":"mg scavenging qte","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"mg speedy snail","folderPath":"folders/mg speedy snail.yy","name":"mg speedy snail","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"objects","folderPath":"folders/objects.yy","name":"objects","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -19,7 +21,9 @@
     {"$GMFolder":"","%Name":"sprites","folderPath":"folders/sprites.yy","name":"sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"tilesets","folderPath":"folders/tilesets.yy","name":"tilesets","resourceType":"GMFolder","resourceVersion":"2.0",},
   ],
-  "ForcedPrefabProjectReferences":[],
+  "ForcedPrefabProjectReferences":[
+    {"link":"io.gamemaker.gm_filter_tintfilter-1.0.0","name":"io.gamemaker.gm_filter_tintfilter-1.0.0","path":"io.gamemaker.gm_filter_tintfilter-1.0.0.yyp",},
+  ],
   "IncludedFiles":[],
   "isEcma":false,
   "LibraryEmitters":[],
@@ -30,6 +34,7 @@
   "resources":[
     {"id":{"name":"FontMoney","path":"fonts/FontMoney/FontMoney.yy",},},
     {"id":{"name":"FontTimer","path":"fonts/FontTimer/FontTimer.yy",},},
+    {"id":{"name":"FontTimerQTE","path":"fonts/FontTimerQTE/FontTimerQTE.yy",},},
     {"id":{"name":"mgScavengingQTE","path":"objects/mgScavengingQTE/mgScavengingQTE.yy",},},
     {"id":{"name":"mgSpeedySnail","path":"objects/mgSpeedySnail/mgSpeedySnail.yy",},},
     {"id":{"name":"obj_Crystal_Ball","path":"objects/obj_Crystal_Ball/obj_Crystal_Ball.yy",},},
