@@ -1,12 +1,13 @@
 active = true;
 QTE = "failed";
+counter = 0;
 
 randomise();
 ranNum = irandom(3);
 
 show_debug_message("made timer")
 timer = game_get_speed( gamespeed_fps );
-time = 5;
+time = 2;
 alarm[0] = 1; // starts timer immediately
 
 
@@ -19,5 +20,5 @@ alarm[0] = 1; // starts timer immediately
 		instance_deactivate_object(button);
 	}
 	
-	
-// add a counter so you have to get it right three times ????
+
+// add a counter so you have to get it right three times ???? //
