@@ -8,7 +8,7 @@ for (var i = 0; i < ds_list_size(insts); i++)
 		// Update occupying cell if we are moused over one
 		if (draggable = true)
 		{
-			other_cell = instance_position(mouse_x, mouse_y, obj_Shop_Grid_Cell);
+			other_cell = instance_position(mouse_x, mouse_y, obj_Generic_Grid_Cell);
 			if (other_cell != noone && other_cell != occupying)
 			{
 				this_cell = occupying;

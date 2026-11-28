@@ -12,6 +12,6 @@ else if (occupying != -1) {
 	y = occupying.y
 }
 else {
-	occupying = instance_nearest(x, y, obj_Shop_Grid_Cell);
+	occupying = instance_nearest(x, y, obj_Generic_Grid_Cell);
 	occupying.occupied_by = id;
 }

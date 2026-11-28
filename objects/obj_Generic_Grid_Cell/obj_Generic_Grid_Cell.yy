@@ -1,13 +1,13 @@
 {
   "$GMObject":"",
-  "%Name":"obj_Shop_Grid_Cell",
+  "%Name":"obj_Generic_Grid_Cell",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":7,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":10,"eventType":6,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"obj_Shop_Grid_Cell",
+  "name":"obj_Generic_Grid_Cell",
   "overriddenProperties":[],
   "parent":{
     "name":"objects",
