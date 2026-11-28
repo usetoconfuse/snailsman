@@ -29,6 +29,7 @@
     {"name":"inst_3837DE57","path":"rooms/rm_Shop/rm_Shop.yy",},
     {"name":"inst_2D414F14","path":"rooms/rm_Shop/rm_Shop.yy",},
     {"name":"inst_6989EC13","path":"rooms/rm_Shop/rm_Shop.yy",},
+    {"name":"inst_1633ED2E","path":"rooms/rm_Shop/rm_Shop.yy",},
   ],
   "isDnd":false,
   "layers":[
@@ -77,6 +78,7 @@
         {"$GMRInstance":"v4","%Name":"inst_DDC7039","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_DDC7039","objectId":{"name":"obj_Generic_Grid_Cell","path":"objects/obj_Generic_Grid_Cell/obj_Generic_Grid_Cell.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.1065089,"scaleY":1.0588884,"x":369.94672,"y":309.2032,},
         {"$GMRInstance":"v4","%Name":"inst_5F4A77F4","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_5F4A77F4","objectId":{"name":"obj_Portrait","path":"objects/obj_Portrait/obj_Portrait.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":67.0,"y":65.27792,},
         {"$GMRInstance":"v4","%Name":"inst_56884E9B","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_56884E9B","objectId":{"name":"obj_NPC_Wizard","path":"objects/obj_NPC_Wizard/obj_NPC_Wizard.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":0.6212023,"scaleY":0.62120235,"x":135.0,"y":383.32538,},
+        {"$GMRInstance":"v4","%Name":"inst_1633ED2E","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_1633ED2E","objectId":{"name":"obj_Sell_Button","path":"objects/obj_Sell_Button/obj_Sell_Button.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":558.7059,"y":233.32538,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRBackgroundLayer":"","%Name":"Background","animationFPS":15.0,"animationSpeedType":0,"colour":4278190080,"depth":100,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"hspeed":0.0,"htiled":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"layers":[],"name":"Background","properties":[],"resourceType":"GMRBackgroundLayer","resourceVersion":"2.0","spriteId":null,"stretch":false,"userdefinedAnimFPS":false,"userdefinedDepth":false,"visible":true,"vspeed":0.0,"vtiled":false,"x":0,"y":0,},
   ],
