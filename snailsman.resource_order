@@ -4,9 +4,9 @@
     {"name":"mg button pressed","order":8,"path":"folders/mg buttons/button sprites/mg button pressed.yy",},
   ],
   "ResourceOrderSettings":[
-    {"name":"FontTimerQTE","order":1,"path":"fonts/FontTimerQTE/FontTimerQTE.yy",},
     {"name":"FontMoney","order":2,"path":"fonts/FontMoney/FontMoney.yy",},
     {"name":"FontTimer","order":1,"path":"fonts/FontTimer/FontTimer.yy",},
+    {"name":"FontTimerQTE","order":1,"path":"fonts/FontTimerQTE/FontTimerQTE.yy",},
     {"name":"obj_Crystal_Ball","order":11,"path":"objects/obj_Crystal_Ball/obj_Crystal_Ball.yy",},
     {"name":"obj_Generic_Grid_Cell","order":8,"path":"objects/obj_Generic_Grid_Cell/obj_Generic_Grid_Cell.yy",},
     {"name":"obj_Generic_NPC","order":14,"path":"objects/obj_Generic_NPC/obj_Generic_NPC.yy",},
