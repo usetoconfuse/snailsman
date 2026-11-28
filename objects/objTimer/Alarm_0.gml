@@ -1,4 +1,6 @@
-timeSec -= 1;
-if (timeSec == 0) {
-	room_goto()
+time--;
+alarm[0] = timer;
+if ( time = 0 ) {
+	// thing happens here //
+	
 }

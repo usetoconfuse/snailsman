@@ -25,8 +25,8 @@
   "nineSlice":null,
   "origin":0,
   "parent":{
-    "name":"mg speedy snail",
-    "path":"folders/mg speedy snail.yy",
+    "name":"button sprites",
+    "path":"folders/mg buttons/button sprites.yy",
   },
   "preMultiplyAlpha":false,
   "resourceType":"GMSprite",

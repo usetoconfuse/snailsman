@@ -10,6 +10,8 @@
   },
   "defaultScriptType":1,
   "Folders":[
+    {"$GMFolder":"","%Name":"button sprites","folderPath":"folders/mg buttons/button sprites.yy","name":"button sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"mg buttons","folderPath":"folders/mg buttons.yy","name":"mg buttons","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"mg scavenging qte","folderPath":"folders/mg scavenging qte.yy","name":"mg scavenging qte","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"mg speedy snail","folderPath":"folders/mg speedy snail.yy","name":"mg speedy snail","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"objects","folderPath":"folders/objects.yy","name":"objects","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -22,7 +24,7 @@
   "isEcma":false,
   "LibraryEmitters":[],
   "MetaData":{
-    "IDEVersion":"2026.1.1.34",
+    "IDEVersion":"2024.14.4.222",
   },
   "name":"snailsman",
   "resources":[
@@ -54,6 +56,7 @@
     {"id":{"name":"sprSnoby","path":"sprites/sprSnoby/sprSnoby.yy",},},
     {"id":{"name":"sprTilemapBg","path":"sprites/sprTilemapBg/sprTilemapBg.yy",},},
     {"id":{"name":"sprTilemapWalls","path":"sprites/sprTilemapWalls/sprTilemapWalls.yy",},},
+    {"id":{"name":"sprTimer","path":"sprites/sprTimer/sprTimer.yy",},},
     {"id":{"name":"tilesetBg","path":"tilesets/tilesetBg/tilesetBg.yy",},},
     {"id":{"name":"tilesetInteraction","path":"tilesets/tilesetInteraction/tilesetInteraction.yy",},},
     {"id":{"name":"tilesetWalls","path":"tilesets/tilesetWalls/tilesetWalls.yy",},},

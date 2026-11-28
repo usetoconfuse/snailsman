@@ -1,3 +1,10 @@
-timeSec = 60;
-timeSpeed = 1;
-alarm[0] = 30;
+timer = game_get_speed( gamespeed_fps );
+
+/*
+--- CONVERSIONS ---
+0.1 = 5 SECONDS
+1 = 60 SECONDS
+*/
+
+time = 60;
+alarm[0] = 1; // starts timer immediately

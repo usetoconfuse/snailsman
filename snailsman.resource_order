@@ -1,11 +1,18 @@
 {
   "FolderOrderSettings":[
+    {"name":"button sprites","order":6,"path":"folders/mg buttons/button sprites.yy",},
+    {"name":"mg buttons","order":4,"path":"folders/mg buttons.yy",},
     {"name":"mg scavenging qte","order":1,"path":"folders/mg scavenging qte.yy",},
   ],
   "ResourceOrderSettings":[
+    {"name":"objButtonD","order":1,"path":"objects/objButtonD/objButtonD.yy",},
     {"name":"objTimer","order":2,"path":"objects/objTimer/objTimer.yy",},
     {"name":"roomMgScavenge","order":2,"path":"rooms/roomMgScavenge/roomMgScavenge.yy",},
     {"name":"roomMgTravel","order":1,"path":"rooms/roomMgTravel/roomMgTravel.yy",},
     {"name":"roomTest","order":3,"path":"rooms/roomTest/roomTest.yy",},
+    {"name":"sprButtonA","order":3,"path":"sprites/sprButtonA/sprButtonA.yy",},
+    {"name":"sprButtonD","order":1,"path":"sprites/sprButtonD/sprButtonD.yy",},
+    {"name":"sprButtonDPressed","order":2,"path":"sprites/sprButtonDPressed/sprButtonDPressed.yy",},
+    {"name":"sprTimer","order":3,"path":"sprites/sprTimer/sprTimer.yy",},
   ],
 }

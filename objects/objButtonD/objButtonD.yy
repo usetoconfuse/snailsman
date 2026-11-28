@@ -8,8 +8,8 @@
   "name":"objButtonD",
   "overriddenProperties":[],
   "parent":{
-    "name":"mg speedy snail",
-    "path":"folders/mg speedy snail.yy",
+    "name":"mg buttons",
+    "path":"folders/mg buttons.yy",
   },
   "parentObjectId":null,
   "persistent":false,
