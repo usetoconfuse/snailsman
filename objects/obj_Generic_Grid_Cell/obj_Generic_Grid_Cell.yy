@@ -38,10 +38,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"spr_Shop_Grid_Cell",
-    "path":"sprites/spr_Shop_Grid_Cell/spr_Shop_Grid_Cell.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":false,
 }
