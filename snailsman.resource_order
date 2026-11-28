@@ -5,9 +5,12 @@
     {"name":"sprites","order":7,"path":"folders/sprites.yy",},
   ],
   "ResourceOrderSettings":[
+    {"name":"obj_Mushroom_2","order":3,"path":"objects/obj_Mushroom_2/obj_Mushroom_2.yy",},
+    {"name":"obj_Mushroom","order":4,"path":"objects/obj_Mushroom/obj_Mushroom.yy",},
     {"name":"obj_Shop_Grid_Cell","order":2,"path":"objects/obj_Shop_Grid_Cell/obj_Shop_Grid_Cell.yy",},
     {"name":"obj_Shop_Grid","order":1,"path":"objects/obj_Shop_Grid/obj_Shop_Grid.yy",},
     {"name":"objSnoby","order":11,"path":"objects/objSnoby/objSnoby.yy",},
+    {"name":"spr_Mushroom_2","order":3,"path":"sprites/spr_Mushroom_2/spr_Mushroom_2.yy",},
     {"name":"spr_Shop_Grid_Cell","order":2,"path":"sprites/spr_Shop_Grid_Cell/spr_Shop_Grid_Cell.yy",},
     {"name":"spr_Shop_Grid","order":1,"path":"sprites/spr_Shop_Grid/spr_Shop_Grid.yy",},
     {"name":"sprSnoby","order":10,"path":"sprites/sprSnoby/sprSnoby.yy",},
