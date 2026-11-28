@@ -51,6 +51,7 @@
     {"id":{"name":"objMOVEROOM","path":"objects/objMOVEROOM/objMOVEROOM.yy",},},
     {"id":{"name":"objSnoby","path":"objects/objSnoby/objSnoby.yy",},},
     {"id":{"name":"objTimer","path":"objects/objTimer/objTimer.yy",},},
+    {"id":{"name":"objTimerQTE","path":"objects/objTimerQTE/objTimerQTE.yy",},},
     {"id":{"name":"test_Spawn_NPC_With_Click","path":"objects/test_Spawn_NPC_With_Click/test_Spawn_NPC_With_Click.yy",},},
     {"id":{"name":"rm_Shop","path":"rooms/rm_Shop/rm_Shop.yy",},},
     {"id":{"name":"roomGameOver","path":"rooms/roomGameOver/roomGameOver.yy",},},

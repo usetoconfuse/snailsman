@@ -16,6 +16,7 @@
     {"name":"obj_Snail","order":4,"path":"objects/obj_Snail/obj_Snail.yy",},
     {"name":"objSnoby","order":7,"path":"objects/objSnoby/objSnoby.yy",},
     {"name":"objTimer","order":2,"path":"objects/objTimer/objTimer.yy",},
+    {"name":"objTimerQTE","order":1,"path":"objects/objTimerQTE/objTimerQTE.yy",},
     {"name":"test_Spawn_NPC_With_Click","order":1,"path":"objects/test_Spawn_NPC_With_Click/test_Spawn_NPC_With_Click.yy",},
     {"name":"spr_Crystal_Ball","order":14,"path":"sprites/spr_Crystal_Ball/spr_Crystal_Ball.yy",},
     {"name":"spr_Mushroom_2","order":8,"path":"sprites/spr_Mushroom_2/spr_Mushroom_2.yy",},
