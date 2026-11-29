@@ -8,8 +8,8 @@
   "name":"objSetHMoney",
   "overriddenProperties":[],
   "parent":{
-    "name":"snailsman",
-    "path":"snailsman.yyp",
+    "name":"objects",
+    "path":"folders/objects.yy",
   },
   "parentObjectId":null,
   "persistent":true,

@@ -1,1 +1,1 @@
-draw_text(x, y, time);
+//draw_text(x, y, time);

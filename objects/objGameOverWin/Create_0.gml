@@ -1,0 +1,1 @@
+money = obj_Money_Counter.money;
