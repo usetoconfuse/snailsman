@@ -12,6 +12,7 @@
   ],
   "ResourceOrderSettings":[
     {"name":"FontMoney","order":2,"path":"fonts/FontMoney/FontMoney.yy",},
+    {"name":"FontTimerPatience","order":3,"path":"fonts/FontTimerPatience/FontTimerPatience.yy",},
     {"name":"FontTimerQTE","order":1,"path":"fonts/FontTimerQTE/FontTimerQTE.yy",},
     {"name":"obj_Generic_Item","order":4,"path":"objects/obj_Generic_Item/obj_Generic_Item.yy",},
     {"name":"obj_Generic_Key_Button","order":5,"path":"objects/obj_Generic_Key_Button/obj_Generic_Key_Button.yy",},
@@ -55,6 +56,7 @@
     {"name":"objButtonD","order":1,"path":"objects/objButtonD/objButtonD.yy",},
     {"name":"objButtonW","order":3,"path":"objects/objButtonW/objButtonW.yy",},
     {"name":"objMoveSnoby","order":1,"path":"objects/objMoveSnoby/objMoveSnoby.yy",},
+    {"name":"objNPCPatience","order":4,"path":"objects/objNPCPatience/objNPCPatience.yy",},
     {"name":"objSnobyBackup","order":2,"path":"objects/objSnobyBackup/objSnobyBackup.yy",},
     {"name":"objTimer","order":9,"path":"objects/objTimer/objTimer.yy",},
     {"name":"objTimerQTE","order":1,"path":"objects/objTimerQTE/objTimerQTE.yy",},
