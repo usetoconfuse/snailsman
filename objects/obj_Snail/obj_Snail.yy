@@ -1,7 +1,9 @@
 {
   "$GMObject":"",
   "%Name":"obj_Snail",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"obj_Snail",
   "overriddenProperties":[],
@@ -30,10 +32,7 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":{
-    "name":"spr_Snail",
-    "path":"sprites/spr_Snail/spr_Snail.yy",
-  },
+  "spriteId":null,
   "spriteMaskId":null,
   "visible":true,
 }
