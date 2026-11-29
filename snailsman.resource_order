@@ -1,12 +1,12 @@
 {
   "FolderOrderSettings":[
     {"name":"Fonts","order":3,"path":"folders/Fonts.yy",},
-    {"name":"sounds","order":5,"path":"folders/sounds.yy",},
     {"name":"button sprites","order":4,"path":"folders/mg buttons/button sprites.yy",},
     {"name":"mg button pressed","order":8,"path":"folders/mg buttons/button sprites/mg button pressed.yy",},
     {"name":"items","order":4,"path":"folders/objects/items.yy",},
     {"name":"npcs","order":3,"path":"folders/objects/npcs.yy",},
     {"name":"ui","order":5,"path":"folders/objects/ui.yy",},
+    {"name":"sounds","order":5,"path":"folders/sounds.yy",},
     {"name":"items","order":10,"path":"folders/sprites/items.yy",},
     {"name":"npcs","order":11,"path":"folders/sprites/npcs.yy",},
     {"name":"ui","order":12,"path":"folders/sprites/ui.yy",},
