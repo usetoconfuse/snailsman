@@ -1,5 +1,3 @@
-event_inherited();
-
 // Check if being dragged
 if (draggable = false)
 {
