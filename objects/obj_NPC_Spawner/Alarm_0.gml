@@ -1,12 +1,12 @@
-var spawn_num = irandom(5) + 10; // Spawn 10-15 NPCs to start
+var spawn_num = irandom(2) + 3; // Spawn 3-5 NPCs to start
 
 show_debug_message("Attempting to spawn " + string(spawn_num) + " NPCS");
 for (var i = 0; i < spawn_num; i++)
 {
-	seed = irandom(99);
+	seed = irandom(19);
 	if (active_npcs[seed] == -1) // Fail if we are trying to spawn in an existing slot (less NPCs spawn the more there are)
 	{
-		x_value = (room_width * seed / 100) + 300;
+		x_value = (room_width * seed / 20) + 300;
 		y_value = irandom(150) + 850;
 		
 		plr = instance_nearest(x_value, y_value, obj_Snail);
@@ -21,6 +21,6 @@ for (var i = 0; i < spawn_num; i++)
 	}
 }
 
-// Do this again in 30-50 seconds
-var interval = irandom(20) + 30;
+// Do this again in 5-20 seconds
+var interval = irandom(15) + 5;
 alarm[0] = interval * game_speed;
