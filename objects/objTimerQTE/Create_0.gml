@@ -6,6 +6,6 @@ timer = game_get_speed( gamespeed_fps );
 1 = 60 SECONDS
 */
 
-time = 10;
-timeTotal = 10;
+time = 5;
+timeTotal = 5;
 alarm[0] = 1; // starts timer immediately

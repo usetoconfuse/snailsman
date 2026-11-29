@@ -1,9 +1,13 @@
 active = true;
 QTE = "failed";
 counter = 0;
-
+haggle = false;
 randomise();
 ranNum = irandom(3);
+//global.hMoney = 0;
+
+
+var money_counter = instance_find(obj_Money_Counter, 0);
 
 show_debug_message("made timer")
 timer = game_get_speed( gamespeed_fps );
