@@ -4,7 +4,7 @@ depth = -50;
 draw_self();
 draw_set_font(FontTimer);
 draw_set_colour(c_black);
-draw_text(x-68, y-35, time);
+draw_text(x-68, y-20, time);
 //draw_text(x, 42, time);
 
 thing = (time/timeTotal) * 100;

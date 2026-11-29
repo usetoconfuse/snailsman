@@ -28,7 +28,10 @@ for (var i = 0; i < ds_list_size(insts); i++)
 					other_item = other_cell.occupied_by;
 					other_cell.occupied_by = inst;
 					occupying = other_cell;
-					other_item.occupying = -1;
+					if(!is_undefined(other_item))
+					{
+						other_item.occupying = -1;
+					}
 					if (this_cell != -1)
 					{
 						this_cell.occupied_by = other_item;

@@ -5,6 +5,6 @@ if (occupying != -1)
 }
 else
 {
-	vy += 0.05;
+	vy += 0.02;
 	y += vy;
 }

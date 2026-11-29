@@ -63,6 +63,7 @@
     {"id":{"name":"obj_Item_Potion","path":"objects/obj_Item_Potion/obj_Item_Potion.yy",},},
     {"id":{"name":"obj_Item_Roast","path":"objects/obj_Item_Roast/obj_Item_Roast.yy",},},
     {"id":{"name":"obj_Item_Shield","path":"objects/obj_Item_Shield/obj_Item_Shield.yy",},},
+    {"id":{"name":"obj_Item_Spawner","path":"objects/obj_Item_Spawner/obj_Item_Spawner.yy",},},
     {"id":{"name":"obj_Item_Tiara","path":"objects/obj_Item_Tiara/obj_Item_Tiara.yy",},},
     {"id":{"name":"obj_Item_Vial","path":"objects/obj_Item_Vial/obj_Item_Vial.yy",},},
     {"id":{"name":"obj_Item_Wand","path":"objects/obj_Item_Wand/obj_Item_Wand.yy",},},
