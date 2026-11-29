@@ -12,8 +12,8 @@
     {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_Generic_NPC","path":"objects/obj_Generic_NPC/obj_Generic_NPC.yy",},"propertyId":{"name":"value_mult","path":"objects/obj_Generic_NPC/obj_Generic_NPC.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"3",},
   ],
   "parent":{
-    "name":"objects",
-    "path":"folders/objects.yy",
+    "name":"npcs",
+    "path":"folders/objects/npcs.yy",
   },
   "parentObjectId":{
     "name":"obj_Generic_NPC",

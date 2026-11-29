@@ -2,7 +2,7 @@
 if (position_meeting(mouse_x, mouse_y, self))
 {
 	insts = ds_list_create();
-	instance_position_list(mouse_x, mouse_y, obj_Generic_Shop_Item, insts, true);
+	instance_position_list(mouse_x, mouse_y, obj_Generic_Item, insts, true);
 	for (var i = 0; i < ds_list_size(insts); i++)
 	{
 		inst = ds_list_find_value(insts, i);

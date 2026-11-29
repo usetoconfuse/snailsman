@@ -9,8 +9,8 @@
   "name":"obj_Generic_NPC",
   "overriddenProperties":[],
   "parent":{
-    "name":"objects",
-    "path":"folders/objects.yy",
+    "name":"npcs",
+    "path":"folders/objects/npcs.yy",
   },
   "parentObjectId":null,
   "persistent":false,

@@ -10,8 +10,8 @@
   "name":"obj_Generic_Grid_Cell",
   "overriddenProperties":[],
   "parent":{
-    "name":"objects",
-    "path":"folders/objects.yy",
+    "name":"ui",
+    "path":"folders/objects/ui.yy",
   },
   "parentObjectId":{
     "name":"objMoveSnoby",

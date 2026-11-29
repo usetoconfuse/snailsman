@@ -6,8 +6,8 @@
   "name":"obj_Shop_Grid",
   "overriddenProperties":[],
   "parent":{
-    "name":"objects",
-    "path":"folders/objects.yy",
+    "name":"ui",
+    "path":"folders/objects/ui.yy",
   },
   "parentObjectId":{
     "name":"objMoveSnoby",

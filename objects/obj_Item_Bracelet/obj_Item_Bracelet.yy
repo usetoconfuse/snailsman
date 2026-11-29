@@ -6,12 +6,12 @@
   "name":"obj_Item_Bracelet",
   "overriddenProperties":[],
   "parent":{
-    "name":"objects",
-    "path":"folders/objects.yy",
+    "name":"items",
+    "path":"folders/objects/items.yy",
   },
   "parentObjectId":{
-    "name":"obj_Generic_Shop_Item",
-    "path":"objects/obj_Generic_Shop_Item/obj_Generic_Shop_Item.yy",
+    "name":"obj_Generic_Item",
+    "path":"objects/obj_Generic_Item/obj_Generic_Item.yy",
   },
   "persistent":false,
   "physicsAngularDamping":0.1,
