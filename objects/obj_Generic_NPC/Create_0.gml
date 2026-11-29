@@ -1,6 +1,6 @@
 dialog = instance_create_depth(x-135, y-383, -5, obj_Sell_Window, 
 {
-    npc_type: self.object_index
+    belongs_to: self.id
 });
 
 image_xscale = 0.62;

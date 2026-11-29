@@ -5,7 +5,6 @@
   ],
   "ResourceOrderSettings":[
     {"name":"FontMoney","order":2,"path":"fonts/FontMoney/FontMoney.yy",},
-    {"name":"FontTimer","order":1,"path":"fonts/FontTimer/FontTimer.yy",},
     {"name":"FontTimerQTE","order":1,"path":"fonts/FontTimerQTE/FontTimerQTE.yy",},
     {"name":"obj_Crystal_Ball","order":11,"path":"objects/obj_Crystal_Ball/obj_Crystal_Ball.yy",},
     {"name":"obj_Generic_Grid_Cell","order":8,"path":"objects/obj_Generic_Grid_Cell/obj_Generic_Grid_Cell.yy",},
@@ -39,6 +38,7 @@
     {"name":"spr_Snail_Idle","order":4,"path":"sprites/spr_Snail_Idle/spr_Snail_Idle.yy",},
     {"name":"spr_Snail_Left","order":19,"path":"sprites/spr_Snail_Left/spr_Snail_Left.yy",},
     {"name":"spr_Snail_Right","order":18,"path":"sprites/spr_Snail_Right/spr_Snail_Right.yy",},
+    {"name":"spr_Timer_Sign","order":20,"path":"sprites/spr_Timer_Sign/spr_Timer_Sign.yy",},
     {"name":"sprBarTemp","order":14,"path":"sprites/sprBarTemp/sprBarTemp.yy",},
     {"name":"sprBg","order":16,"path":"sprites/sprBg/sprBg.yy",},
     {"name":"sprButtonA","order":2,"path":"sprites/sprButtonA/sprButtonA.yy",},

@@ -1,4 +1,4 @@
-portrait.sprite_index = asset_get_index(npc_type.portrait);
-sell_indicator.sprite_index = asset_get_index(npc_type.favourite.sprite_index);
+portrait.sprite_index = belongs_to.portrait;
+sell_indicator.sprite_index = object_get_sprite(belongs_to.favourite);
 sell_indicator.image_alpha = 0.5;
 draw_self();

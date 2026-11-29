@@ -7,5 +7,5 @@ sell_indicator = instance_create_depth(sell_cell.x, sell_cell.y, -6, obj_Sell_It
 sell_button = instance_create_depth(x+502, y+278, -8, obj_Sell_Button,
 {
 	item_cell: sell_cell,
-	selling_to: npc_type
+	selling_to: belongs_to
 });
