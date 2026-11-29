@@ -51,6 +51,7 @@ for (var i = 0; i < ds_list_size(insts); i++)
 		if (occupying.object_index == obj_Sell_Grid_Cell)
 		{
 			depth = -90;
+			audio_play_sound(snd_NPC_High, 10, false, 0.9, 0.7);
 		}
 		else
 		{

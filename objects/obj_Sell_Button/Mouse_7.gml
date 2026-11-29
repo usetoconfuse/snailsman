@@ -13,6 +13,8 @@ if (item_cell.occupied_by != -1)
 	{
 		money_counter.money += 1 * selling_to.value_mult;
 	}
+	
+	audio_play_sound(snd_Sell, 10, false, 0.6, 0.3);
 		
 	// Destroy the sold item and the NPC you sold it to
 	instance_destroy(selling_to);
