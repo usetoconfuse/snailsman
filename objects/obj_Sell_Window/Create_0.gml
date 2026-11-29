@@ -1,4 +1,4 @@
-portrait = instance_create_depth(x+39, y+35, -6, obj_Portrait);
+portrait = instance_create_depth(x+39, y+35, -6, obj_Sell_Portrait);
 
 sell_cell = instance_create_depth(x+341, y+279, -7, obj_Sell_Grid_Cell)
 

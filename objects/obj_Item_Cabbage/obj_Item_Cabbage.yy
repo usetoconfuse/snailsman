@@ -1,15 +1,18 @@
 {
   "$GMObject":"",
-  "%Name":"obj_Portrait",
+  "%Name":"obj_Item_Cabbage",
   "eventList":[],
   "managed":true,
-  "name":"obj_Portrait",
+  "name":"obj_Item_Cabbage",
   "overriddenProperties":[],
   "parent":{
-    "name":"ui",
-    "path":"folders/objects/ui.yy",
+    "name":"items",
+    "path":"folders/objects/items.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_Generic_Item",
+    "path":"objects/obj_Generic_Item/obj_Generic_Item.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -27,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_Item_Cabbage",
+    "path":"sprites/spr_Item_Cabbage/spr_Item_Cabbage.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

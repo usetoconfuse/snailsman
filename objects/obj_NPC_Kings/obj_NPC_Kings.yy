@@ -37,8 +37,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_NPC_Wizard",
-    "path":"sprites/spr_NPC_Wizard/spr_NPC_Wizard.yy",
+    "name":"spr_NPC_Kings",
+    "path":"sprites/spr_NPC_Kings/spr_NPC_Kings.yy",
   },
   "spriteMaskId":null,
   "visible":true,
