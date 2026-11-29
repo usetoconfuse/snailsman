@@ -1,18 +1,18 @@
 {
   "$GMObject":"",
-  "%Name":"test_Spawn_NPC_With_Click",
-  "eventList":[
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":17,"eventType":9,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
-  ],
+  "%Name":"obj_Item_Cheese",
+  "eventList":[],
   "managed":true,
-  "name":"test_Spawn_NPC_With_Click",
+  "name":"obj_Item_Cheese",
   "overriddenProperties":[],
   "parent":{
-    "name":"snailsman",
-    "path":"snailsman.yyp",
+    "name":"items",
+    "path":"folders/objects/items.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_Generic_Item",
+    "path":"objects/obj_Generic_Item/obj_Generic_Item.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
@@ -30,7 +30,10 @@
   "resourceType":"GMObject",
   "resourceVersion":"2.0",
   "solid":false,
-  "spriteId":null,
+  "spriteId":{
+    "name":"spr_Item_Cheese",
+    "path":"sprites/spr_Item_Cheese/spr_Item_Cheese.yy",
+  },
   "spriteMaskId":null,
   "visible":true,
 }

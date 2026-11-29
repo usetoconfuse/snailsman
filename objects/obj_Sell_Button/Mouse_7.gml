@@ -11,7 +11,7 @@ if (item_cell.occupied_by != -1)
 	}
 	else
 	{
-		money_counter.money += 2 * selling_to.value_mult;
+		money_counter.money += 1 * selling_to.value_mult;
 	}
 		
 	// Destroy the sold item and the NPC you sold it to
