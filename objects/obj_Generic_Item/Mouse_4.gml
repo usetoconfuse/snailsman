@@ -4,6 +4,7 @@ if (inst != noone)
 	with (inst)
 	{
 		draggable = true;
+		vy = 0;
 		depth = -100;
 	}
 }

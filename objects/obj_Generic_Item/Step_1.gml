@@ -1,14 +1,10 @@
 // Check if being dragged
 if (draggable = false)
 {
-	// If not being dragged, snap to the shop cell the object is occupying or nearest cell otherwise
+	// If not being dragged, snap to the shop cell the object is occupying
 	if (occupying != -1) {
 		x = occupying.x
 		y = occupying.y
-	}
-	else {
-		occupying = instance_nearest(x, y, obj_Generic_Grid_Cell);
-		occupying.occupied_by = self;
 	}
 	
 	if (position_meeting(mouse_x, mouse_y, self))

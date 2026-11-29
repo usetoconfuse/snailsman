@@ -1,1 +1,1 @@
-// Empty event needed for alarm to count down
+r_acc = 0;

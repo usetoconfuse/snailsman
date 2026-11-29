@@ -1,3 +1,4 @@
 event_inherited();
 
-depth = -10
+depth = -10;
+vy = 0;
