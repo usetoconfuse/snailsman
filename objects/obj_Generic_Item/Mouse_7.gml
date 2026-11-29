@@ -48,7 +48,14 @@ for (var i = 0; i < ds_list_size(insts); i++)
 			}
 		}
 		draggable = false;
-		depth = -10;
+		if (occupying.object_index == obj_Sell_Grid_Cell)
+		{
+			depth = -90;
+		}
+		else
+		{
+			depth = -10;
+		}
 	}
 }
 

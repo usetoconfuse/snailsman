@@ -1,4 +1,4 @@
-dialog = instance_create_depth(x-294, y-633, -5, obj_Sell_Window, 
+dialog = instance_create_depth(x+100, y-300, -55, obj_Sell_Window, 
 {
     belongs_to: self.id
 });
