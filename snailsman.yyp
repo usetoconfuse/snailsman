@@ -11,7 +11,6 @@
   "defaultScriptType":1,
   "Folders":[
     {"$GMFolder":"","%Name":"Fonts","folderPath":"folders/Fonts.yy","name":"Fonts","resourceType":"GMFolder","resourceVersion":"2.0",},
-    {"$GMFolder":"","%Name":"sounds","folderPath":"folders/sounds.yy","name":"sounds","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"mg buttons","folderPath":"folders/mg buttons.yy","name":"mg buttons","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"button sprites","folderPath":"folders/mg buttons/button sprites.yy","name":"button sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"mg button pressed","folderPath":"folders/mg buttons/button sprites/mg button pressed.yy","name":"mg button pressed","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -22,6 +21,7 @@
     {"$GMFolder":"","%Name":"npcs","folderPath":"folders/objects/npcs.yy","name":"npcs","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"ui","folderPath":"folders/objects/ui.yy","name":"ui","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"rooms","folderPath":"folders/rooms.yy","name":"rooms","resourceType":"GMFolder","resourceVersion":"2.0",},
+    {"$GMFolder":"","%Name":"sounds","folderPath":"folders/sounds.yy","name":"sounds","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"sprites","folderPath":"folders/sprites.yy","name":"sprites","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"items","folderPath":"folders/sprites/items.yy","name":"items","resourceType":"GMFolder","resourceVersion":"2.0",},
     {"$GMFolder":"","%Name":"npcs","folderPath":"folders/sprites/npcs.yy","name":"npcs","resourceType":"GMFolder","resourceVersion":"2.0",},
@@ -110,7 +110,6 @@
     {"id":{"name":"roomMgScavenge","path":"rooms/roomMgScavenge/roomMgScavenge.yy",},},
     {"id":{"name":"roomMgTravel","path":"rooms/roomMgTravel/roomMgTravel.yy",},},
     {"id":{"name":"roomTest","path":"rooms/roomTest/roomTest.yy",},},
-    {"id":{"name":"roomTestYay","path":"rooms/roomTestYay/roomTestYay.yy",},},
     {"id":{"name":"snd_Music","path":"sounds/snd_Music/snd_Music.yy",},},
     {"id":{"name":"snd_NPC_High","path":"sounds/snd_NPC_High/snd_NPC_High.yy",},},
     {"id":{"name":"snd_Sell","path":"sounds/snd_Sell/snd_Sell.yy",},},
