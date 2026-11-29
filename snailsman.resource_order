@@ -5,9 +5,9 @@
     {"name":"items","order":22,"path":"folders/objects/items.yy",},
     {"name":"npcs","order":21,"path":"folders/objects/npcs.yy",},
     {"name":"ui","order":23,"path":"folders/objects/ui.yy",},
-    {"name":"ui","order":26,"path":"folders/sprites/ui.yy",},
     {"name":"items","order":24,"path":"folders/sprites/items.yy",},
     {"name":"npcs","order":25,"path":"folders/sprites/npcs.yy",},
+    {"name":"ui","order":26,"path":"folders/sprites/ui.yy",},
   ],
   "ResourceOrderSettings":[
     {"name":"FontMoney","order":2,"path":"fonts/FontMoney/FontMoney.yy",},
