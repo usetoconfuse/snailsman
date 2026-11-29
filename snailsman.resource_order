@@ -1,6 +1,7 @@
 {
   "FolderOrderSettings":[
     {"name":"Fonts","order":3,"path":"folders/Fonts.yy",},
+    {"name":"button sprites","order":4,"path":"folders/mg buttons/button sprites.yy",},
     {"name":"mg button pressed","order":8,"path":"folders/mg buttons/button sprites/mg button pressed.yy",},
     {"name":"items","order":4,"path":"folders/objects/items.yy",},
     {"name":"npcs","order":3,"path":"folders/objects/npcs.yy",},
@@ -13,6 +14,7 @@
     {"name":"FontMoney","order":2,"path":"fonts/FontMoney/FontMoney.yy",},
     {"name":"FontTimerQTE","order":1,"path":"fonts/FontTimerQTE/FontTimerQTE.yy",},
     {"name":"obj_Generic_Item","order":4,"path":"objects/obj_Generic_Item/obj_Generic_Item.yy",},
+    {"name":"obj_Generic_Key_Button","order":5,"path":"objects/obj_Generic_Key_Button/obj_Generic_Key_Button.yy",},
     {"name":"obj_Item_Arrow","order":16,"path":"objects/obj_Item_Arrow/obj_Item_Arrow.yy",},
     {"name":"obj_Item_Cabbage","order":6,"path":"objects/obj_Item_Cabbage/obj_Item_Cabbage.yy",},
     {"name":"obj_Item_Cheese","order":18,"path":"objects/obj_Item_Cheese/obj_Item_Cheese.yy",},
@@ -49,6 +51,9 @@
     {"name":"obj_Sell_Window","order":8,"path":"objects/obj_Sell_Window/obj_Sell_Window.yy",},
     {"name":"obj_Shop_Grid_Cell","order":3,"path":"objects/obj_Shop_Grid_Cell/obj_Shop_Grid_Cell.yy",},
     {"name":"obj_Shop_Grid","order":2,"path":"objects/obj_Shop_Grid/obj_Shop_Grid.yy",},
+    {"name":"objButtonA","order":2,"path":"objects/objButtonA/objButtonA.yy",},
+    {"name":"objButtonD","order":1,"path":"objects/objButtonD/objButtonD.yy",},
+    {"name":"objButtonW","order":3,"path":"objects/objButtonW/objButtonW.yy",},
     {"name":"objMoveSnoby","order":1,"path":"objects/objMoveSnoby/objMoveSnoby.yy",},
     {"name":"objSnobyBackup","order":2,"path":"objects/objSnobyBackup/objSnobyBackup.yy",},
     {"name":"objTimer","order":9,"path":"objects/objTimer/objTimer.yy",},

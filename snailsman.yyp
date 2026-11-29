@@ -45,6 +45,7 @@
     {"id":{"name":"mgSpeedySnail","path":"objects/mgSpeedySnail/mgSpeedySnail.yy",},},
     {"id":{"name":"obj_Generic_Grid_Cell","path":"objects/obj_Generic_Grid_Cell/obj_Generic_Grid_Cell.yy",},},
     {"id":{"name":"obj_Generic_Item","path":"objects/obj_Generic_Item/obj_Generic_Item.yy",},},
+    {"id":{"name":"obj_Generic_Key_Button","path":"objects/obj_Generic_Key_Button/obj_Generic_Key_Button.yy",},},
     {"id":{"name":"obj_Generic_NPC","path":"objects/obj_Generic_NPC/obj_Generic_NPC.yy",},},
     {"id":{"name":"obj_Item_Arrow","path":"objects/obj_Item_Arrow/obj_Item_Arrow.yy",},},
     {"id":{"name":"obj_Item_Bracelet","path":"objects/obj_Item_Bracelet/obj_Item_Bracelet.yy",},},

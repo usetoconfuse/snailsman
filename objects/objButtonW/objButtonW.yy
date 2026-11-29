@@ -11,7 +11,10 @@
     "name":"mg buttons",
     "path":"folders/mg buttons.yy",
   },
-  "parentObjectId":null,
+  "parentObjectId":{
+    "name":"obj_Generic_Key_Button",
+    "path":"objects/obj_Generic_Key_Button/obj_Generic_Key_Button.yy",
+  },
   "persistent":false,
   "physicsAngularDamping":0.1,
   "physicsDensity":0.5,
