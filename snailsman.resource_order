@@ -1,6 +1,7 @@
 {
   "FolderOrderSettings":[
     {"name":"Fonts","order":3,"path":"folders/Fonts.yy",},
+    {"name":"sounds","order":5,"path":"folders/sounds.yy",},
     {"name":"button sprites","order":4,"path":"folders/mg buttons/button sprites.yy",},
     {"name":"mg button pressed","order":8,"path":"folders/mg buttons/button sprites/mg button pressed.yy",},
     {"name":"items","order":4,"path":"folders/objects/items.yy",},
@@ -34,6 +35,7 @@
     {"name":"obj_Item_Tiara","order":12,"path":"objects/obj_Item_Tiara/obj_Item_Tiara.yy",},
     {"name":"obj_Item_Vial","order":11,"path":"objects/obj_Item_Vial/obj_Item_Vial.yy",},
     {"name":"obj_Item_Wand","order":7,"path":"objects/obj_Item_Wand/obj_Item_Wand.yy",},
+    {"name":"obj_Main_Music","order":8,"path":"objects/obj_Main_Music/obj_Main_Music.yy",},
     {"name":"obj_Money_Counter","order":4,"path":"objects/obj_Money_Counter/obj_Money_Counter.yy",},
     {"name":"obj_NPC_Baba","order":6,"path":"objects/obj_NPC_Baba/obj_NPC_Baba.yy",},
     {"name":"obj_NPC_Bookworm","order":10,"path":"objects/obj_NPC_Bookworm/obj_NPC_Bookworm.yy",},
@@ -66,6 +68,9 @@
     {"name":"objTimer","order":9,"path":"objects/objTimer/objTimer.yy",},
     {"name":"objTimerQTE","order":1,"path":"objects/objTimerQTE/objTimerQTE.yy",},
     {"name":"roomGameOverLose","order":1,"path":"rooms/roomGameOverLose/roomGameOverLose.yy",},
+    {"name":"snd_Music","order":1,"path":"sounds/snd_Music/snd_Music.yy",},
+    {"name":"snd_NPC_High","order":3,"path":"sounds/snd_NPC_High/snd_NPC_High.yy",},
+    {"name":"snd_Sell","order":2,"path":"sounds/snd_Sell/snd_Sell.yy",},
     {"name":"spr_Item_Arrow","order":15,"path":"sprites/spr_Item_Arrow/spr_Item_Arrow.yy",},
     {"name":"spr_Item_Bracelet","order":1,"path":"sprites/spr_Item_Bracelet/spr_Item_Bracelet.yy",},
     {"name":"spr_Item_Cabbage","order":5,"path":"sprites/spr_Item_Cabbage/spr_Item_Cabbage.yy",},
