@@ -33,3 +33,13 @@ items =
 	obj_Item_Poison,
 	obj_Item_Cheese
 ]
+
+randomise(); // Random seed for RNG
+
+// Create a 100-slot array for NPCs
+active_npcs = array_create(100, -1);
+
+player = instance_find(obj_Snail, 0);
+game_speed = game_get_speed(gamespeed_fps);
+
+alarm[0] = 1;
